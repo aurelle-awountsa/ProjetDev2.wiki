@@ -1,4 +1,3 @@
-
 ### 1. Description du Projet
 
 Monsieur Durant éprouve des difficultés dans la gestion efficace de ses enquêtes en raison de la volumineuse documentation générée par l'analyse des éléments de preuve au cours de ses enquêtes. Notre client sollicite nos services pour le développement d'une interface destinée à optimiser la gestion de ses enquêtes en cours.
