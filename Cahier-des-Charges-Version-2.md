@@ -26,7 +26,7 @@ Il convient de noter que Monsieur Durant n'a pas actuellement en place de charte
 - **7.1.** Mise en place d'une interface graphique adoptant le thème de la police ou de Sherlock Holmes.
 - **7.2.** Utilisation d'un code couleur pour visualiser l'état d'avancement des enquêtes en cours.
 - **7.3.** Intégration d'un générateur de graphiques permettant de représenter les corrélations entre les éléments de preuve et les suspects.
-- **7.4.** Création d'une cartographie en temps réel des lieux visités, incluant les informations pertinentes collectées sur place.
+- **7.4.** Création d'une cartographie des lieux visités pendant l'enquête, incluant les informations pertinentes collectées sur place.
 - **7.5.** Développement d'un générateur de frise chronologique qui présente tous les éléments de l'enquête dans leur séquence temporelle.
 - **7.6.** Offrir la possibilité de gérer plusieurs comptes, chacun disposant de sa propre interface.
 - **7.7.** Implémentation d'un calendrier partagé accessible à tous les utilisateurs.
