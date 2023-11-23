@@ -23,7 +23,7 @@ Il convient de noter que Monsieur Durant n'a pas actuellement en place de charte
 
 ### 7. Fonctionnalités
 
-- **7.1.** Intégration d'un générateur de graphiques permettant de représenter les corrélations entre les éléments de preuve et les suspects, tels qu'un graphique représentant tout les suspects qui se trouvaient sur les lieu du crimes ayant un lien avec la preuve, comme par exemple tous ceux chaussant du 45, ou bien tous les suspect étant sur place à l'heure du crime,...
+- **7.1.** Intégration d'un générateur de graphiques permettant de représenter les corrélations entre les éléments de preuve et les suspects, tels qu'un graphique représentant tout les suspects qui se trouvaient sur les lieu du crimes ayant un lien avec la preuve, comme par exemple tous ceux chaussant du 45, ou bien tous les suspects étant sur place à l'heure du crime,...
 - **7.2.** Création d'une cartographie des lieux visités pendant l'enquête, incluant les informations pertinentes collectées sur place.
 - **7.3.** Développement d'un générateur de frise chronologique qui présente tous les éléments de l'enquête dans leur séquence temporelle.
 - **7.4.** Offrir la possibilité de gérer plusieurs comptes, chacun disposant de sa propre interface.
