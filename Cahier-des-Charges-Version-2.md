@@ -19,21 +19,19 @@ La solution finale sera spécifiquement conçue pour l'utilisation de Monsieur D
 
 ### 6. Charte Graphique
 
-Il convient de noter que Monsieur Durant n'a pas actuellement en place de charte graphique spécifique pour son activité, et il n'émet aucune exigence particulière en ce qui concerne le design de la solution envisagée. Cependant, il exprime le souhait que cette solution soit dotée d'une interface graphique.
+Il convient de noter que Monsieur Durant n'a pas actuellement en place de charte graphique spécifique pour son activité, et il n'émet aucune exigence particulière en ce qui concerne le design de la solution envisagée. Cependant, il exprime le souhait que cette solution soit dotée d'une interface graphique adoptant le thème de la police ou de Sherlock Holmes, utilisant d'un code couleur pour visualiser l'état d'avancement des enquêtes en cours.
 
 ### 7. Fonctionnalités
 
-- **7.1.** Mise en place d'une interface graphique adoptant le thème de la police ou de Sherlock Holmes.
-- **7.2.** Utilisation d'un code couleur pour visualiser l'état d'avancement des enquêtes en cours.
-- **7.3.** Intégration d'un générateur de graphiques permettant de représenter les corrélations entre les éléments de preuve et les suspects.
-- **7.4.** Création d'une cartographie des lieux visités pendant l'enquête, incluant les informations pertinentes collectées sur place.
-- **7.5.** Développement d'un générateur de frise chronologique qui présente tous les éléments de l'enquête dans leur séquence temporelle.
-- **7.6.** Offrir la possibilité de gérer plusieurs comptes, chacun disposant de sa propre interface.
-- **7.7.** Implémentation d'un calendrier partagé accessible à tous les utilisateurs.
-- **7.8.** Capacité d'enregistrer des informations cruciales telles que les lieux importants, les preuves et les indices découverts, ainsi que les suspects dans chaque enquête.
-- **7.9.** Permettre l'ajout d'annotations aux dossiers des suspects.
-- **7.10.** Intégration d'une fonction de raisonnement ou de supposition, par exemple, l'identification de zones à haut risque de criminalité ou la formulation d'hypothèses sur les coupables.
-- **7.11.** Fournir un système capable de proposer des modes opératoires en fonction des enquêtes en cours.
+- **7.1.** Intégration d'un générateur de graphiques permettant de représenter les corrélations entre les éléments de preuve et les suspects, tels qu'un graphique représentant tout les suspects qui se trouvaient sur les lieu du crimes ayant un lien avec la preuve, comme par exemple tous ceux chaussant du 45, ou bien tous les suspect étant sur place à l'heure du crime,...
+- **7.2.** Création d'une cartographie des lieux visités pendant l'enquête, incluant les informations pertinentes collectées sur place.
+- **7.3.** Développement d'un générateur de frise chronologique qui présente tous les éléments de l'enquête dans leur séquence temporelle.
+- **7.4.** Offrir la possibilité de gérer plusieurs comptes, chacun disposant de sa propre interface.
+- **7.5.** Implémentation d'un calendrier partagé accessible à tous les utilisateurs.
+- **7.6.** Capacité d'enregistrer des informations cruciales telles que les lieux importants, les preuves et les indices découverts, ainsi que les suspects dans chaque enquête.
+- **7.7.** Permettre l'ajout d'annotations aux dossiers des suspects.
+- **7.8.** Intégration d'une fonction de raisonnement ou de supposition, par exemple, l'identification de zones à haut risque de criminalité ou la formulation d'hypothèses sur les coupables.
+- **7.9.** Fournir un système capable de proposer un mode opératoire en fonction de l'enquête en cours. Par exemple si c'est un homicide, un vol ou un Enlèvements,... donner un mode opératoire différent pour chacun de ces cas.
 
 ### 8. Contraintes
 
